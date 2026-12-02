@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application structure
+- Keep the shared institutional header in the root layout and content in separate TanStack leaf routes so every navigation destination renders independently.
+- Keep service data and contact links in the browser-safe shared module; store media as asset pointers to avoid binary repository weight.
+- Define all visual styling in the global semantic design system and use Button variants for calls to action to preserve the reference consistently.
