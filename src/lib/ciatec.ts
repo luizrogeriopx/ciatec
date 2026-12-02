@@ -6,6 +6,8 @@ import seguranca from '@/assets/seguranca.webp.asset.json';
 import automacao from '@/assets/automacao.webp.asset.json';
 import terceirizados from '@/assets/terceirizados.webp.asset.json';
 export const whatsapp = 'https://wa.me/5562994479293';
+export const phone = '(62) 99447-9293';
+export const address = 'Rua Hidrolândia Qd. 23 Lt. 24, Setor Maisa 1, Trindade - GO';
 export const services = [
  { slug: 'climatizacao', title: 'Ar-condicionado e Climatização', image: climatizacao.url, icon: Snowflake, description: 'Soluções em climatização para ambientes empresariais e industriais, com foco em conforto, eficiência e segurança.' },
  { slug: 'refrigeracao', title: 'Refrigeração Comercial e Industrial', image: refrigeracao.url, icon: Thermometer, description: 'Soluções de refrigeração para manter a operação de empresas e indústrias funcionando com eficiência e confiabilidade.' },
