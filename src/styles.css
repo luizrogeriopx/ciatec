@@ -127,3 +127,4 @@ a { text-decoration: none; }
  .content-page { padding: 40px 22px; } .content-heading h1 { font-size: 34px; } .content-heading>p:last-child { font-size: 18px; }
 }
 @media(prefers-reduced-motion:reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+#lovable-badge { display: none !important; visibility: hidden !important; opacity: 0 !important; pointer-events: none !important; }
